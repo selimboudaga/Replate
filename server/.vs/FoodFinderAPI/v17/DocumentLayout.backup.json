@@ -1,0 +1,261 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.net\\FoodFinderAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|d:\\.net\\foodfinderapi\\foodfinderapi\\controllers\\foodpostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|solutionrelative:foodfinderapi\\controllers\\foodpostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|d:\\.net\\foodfinderapi\\foodfinderapi\\dtos\\foodpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|solutionrelative:foodfinderapi\\dtos\\foodpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|d:\\.net\\foodfinderapi\\foodfinderapi\\dtos\\reservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|solutionrelative:foodfinderapi\\dtos\\reservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|d:\\.net\\foodfinderapi\\foodfinderapi\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|solutionrelative:foodfinderapi\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|d:\\.net\\foodfinderapi\\foodfinderapi\\models\\foodpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|solutionrelative:foodfinderapi\\models\\foodpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|d:\\.net\\foodfinderapi\\foodfinderapi\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|solutionrelative:foodfinderapi\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|d:\\.net\\foodfinderapi\\foodfinderapi\\controllers\\savedpostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|solutionrelative:foodfinderapi\\controllers\\savedpostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|d:\\.net\\foodfinderapi\\foodfinderapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|solutionrelative:foodfinderapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|d:\\.net\\foodfinderapi\\foodfinderapi\\dtos\\updatefoodpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|solutionrelative:foodfinderapi\\dtos\\updatefoodpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|d:\\.net\\foodfinderapi\\foodfinderapi\\dtos\\createfoodpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|solutionrelative:foodfinderapi\\dtos\\createfoodpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|d:\\.net\\foodfinderapi\\foodfinderapi\\dtos\\foodtypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|solutionrelative:foodfinderapi\\dtos\\foodtypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|d:\\.net\\foodfinderapi\\foodfinderapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|solutionrelative:foodfinderapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|d:\\.net\\foodfinderapi\\foodfinderapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|solutionrelative:foodfinderapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|d:\\.net\\foodfinderapi\\foodfinderapi\\services\\groqaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|solutionrelative:foodfinderapi\\services\\groqaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|d:\\.net\\foodfinderapi\\foodfinderapi\\migrations\\20251202213106_addquantityreservedcolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26323C8D-6E63-484B-A0EF-12EA880B22C2}|FoodFinderAPI\\FoodFinderAPI.csproj|solutionrelative:foodfinderapi\\migrations\\20251202213106_addquantityreservedcolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FoodPostsController.cs",
+              "DocumentMoniker": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Controllers\\FoodPostsController.cs",
+              "RelativeDocumentMoniker": "FoodFinderAPI\\Controllers\\FoodPostsController.cs",
+              "ToolTip": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Controllers\\FoodPostsController.cs",
+              "RelativeToolTip": "FoodFinderAPI\\Controllers\\FoodPostsController.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAowFcAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T11:13:40.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FoodPost.cs",
+              "DocumentMoniker": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Models\\FoodPost.cs",
+              "RelativeDocumentMoniker": "FoodFinderAPI\\Models\\FoodPost.cs",
+              "ToolTip": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Models\\FoodPost.cs",
+              "RelativeToolTip": "FoodFinderAPI\\Models\\FoodPost.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T22:29:54.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReservationsController.cs",
+              "DocumentMoniker": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Controllers\\ReservationsController.cs",
+              "RelativeDocumentMoniker": "FoodFinderAPI\\Controllers\\ReservationsController.cs",
+              "ToolTip": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Controllers\\ReservationsController.cs",
+              "RelativeToolTip": "FoodFinderAPI\\Controllers\\ReservationsController.cs",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAAAAYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T21:39:41.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Models\\Reservation.cs",
+              "RelativeDocumentMoniker": "FoodFinderAPI\\Models\\Reservation.cs",
+              "ToolTip": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Models\\Reservation.cs",
+              "RelativeToolTip": "FoodFinderAPI\\Models\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T21:39:16.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReservationDto.cs",
+              "DocumentMoniker": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Dtos\\ReservationDto.cs",
+              "RelativeDocumentMoniker": "FoodFinderAPI\\Dtos\\ReservationDto.cs",
+              "ToolTip": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Dtos\\ReservationDto.cs",
+              "RelativeToolTip": "FoodFinderAPI\\Dtos\\ReservationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T21:39:03.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FoodPostDto.cs",
+              "DocumentMoniker": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Dtos\\FoodPostDto.cs",
+              "RelativeDocumentMoniker": "FoodFinderAPI\\Dtos\\FoodPostDto.cs",
+              "ToolTip": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Dtos\\FoodPostDto.cs",
+              "RelativeToolTip": "FoodFinderAPI\\Dtos\\FoodPostDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:31:57.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateFoodPostDto.cs",
+              "DocumentMoniker": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Dtos\\UpdateFoodPostDto.cs",
+              "RelativeDocumentMoniker": "FoodFinderAPI\\Dtos\\UpdateFoodPostDto.cs",
+              "ToolTip": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Dtos\\UpdateFoodPostDto.cs",
+              "RelativeToolTip": "FoodFinderAPI\\Dtos\\UpdateFoodPostDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T15:11:51.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateFoodPostDto.cs",
+              "DocumentMoniker": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Dtos\\CreateFoodPostDto.cs",
+              "RelativeDocumentMoniker": "FoodFinderAPI\\Dtos\\CreateFoodPostDto.cs",
+              "ToolTip": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Dtos\\CreateFoodPostDto.cs",
+              "RelativeToolTip": "FoodFinderAPI\\Dtos\\CreateFoodPostDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T14:08:39.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Dtos\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "FoodFinderAPI\\Dtos\\RegisterDto.cs",
+              "ToolTip": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Dtos\\RegisterDto.cs",
+              "RelativeToolTip": "FoodFinderAPI\\Dtos\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T13:32:51.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SavedPostsController.cs",
+              "DocumentMoniker": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Controllers\\SavedPostsController.cs",
+              "RelativeDocumentMoniker": "FoodFinderAPI\\Controllers\\SavedPostsController.cs",
+              "ToolTip": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Controllers\\SavedPostsController.cs",
+              "RelativeToolTip": "FoodFinderAPI\\Controllers\\SavedPostsController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAiwEIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T15:37:38.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FoodTypeDto.cs",
+              "DocumentMoniker": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Dtos\\FoodTypeDto.cs",
+              "RelativeDocumentMoniker": "FoodFinderAPI\\Dtos\\FoodTypeDto.cs",
+              "ToolTip": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Dtos\\FoodTypeDto.cs",
+              "RelativeToolTip": "FoodFinderAPI\\Dtos\\FoodTypeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:38:58.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "FoodFinderAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "FoodFinderAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAxwOYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:02:13.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Program.cs",
+              "RelativeDocumentMoniker": "FoodFinderAPI\\Program.cs",
+              "ToolTip": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Program.cs",
+              "RelativeToolTip": "FoodFinderAPI\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T11:11:48.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20251202213106_AddQuantityReservedColumn.cs",
+              "DocumentMoniker": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Migrations\\20251202213106_AddQuantityReservedColumn.cs",
+              "RelativeDocumentMoniker": "FoodFinderAPI\\Migrations\\20251202213106_AddQuantityReservedColumn.cs",
+              "ToolTip": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Migrations\\20251202213106_AddQuantityReservedColumn.cs",
+              "RelativeToolTip": "FoodFinderAPI\\Migrations\\20251202213106_AddQuantityReservedColumn.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAADIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T21:31:25.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GroqAIService.cs",
+              "DocumentMoniker": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Services\\GroqAIService.cs",
+              "RelativeDocumentMoniker": "FoodFinderAPI\\Services\\GroqAIService.cs",
+              "ToolTip": "D:\\.net\\FoodFinderAPI\\FoodFinderAPI\\Services\\GroqAIService.cs",
+              "RelativeToolTip": "FoodFinderAPI\\Services\\GroqAIService.cs",
+              "ViewState": "AgIAABIDAAAAAAAAAAAQwCQDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T21:22:00.16Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

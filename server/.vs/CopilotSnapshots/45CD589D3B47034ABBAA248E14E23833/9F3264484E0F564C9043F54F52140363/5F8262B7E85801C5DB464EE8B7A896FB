@@ -1,0 +1,139 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using FoodFinderAPI.Models;
+using FoodFinderAPI.Dtos;
+
+namespace FoodFinderAPI.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class ReservationsController : ControllerBase
+    {
+        private readonly FoodfinderApiContext _context;
+
+        public ReservationsController(FoodfinderApiContext context)
+        {
+            _context = context;
+        }
+
+        // GET: api/Reservations
+        [HttpGet]
+        public async Task<ActionResult<IEnumerable<ReservationDto>>> GetReservations()
+        {
+            return await _context.Reservations
+                .Select(r => new ReservationDto
+                {
+                    Id = r.Id,
+                    FoodPostId = r.FoodPostId,
+                    UserId = r.UserId,
+                    Status = r.Status,
+                    Description = r.Description,
+                    ReservedAt = r.ReservedAt,
+                    PickedUpAt = r.PickedUpAt,
+                    PickupCode = r.PickupCode,
+                    QuantityReserved = r.QuantityReserved
+                })
+                .ToListAsync();
+        }
+
+        // GET: api/Reservations/5
+        [HttpGet("{id}")]
+        public async Task<ActionResult<ReservationDto>> GetReservation(uint id)
+        {
+            var reservation = await _context.Reservations
+                .Where(r => r.Id == id)
+                .Select(r => new ReservationDto
+                {
+                    Id = r.Id,
+                    FoodPostId = r.FoodPostId,
+                    UserId = r.UserId,
+                    Status = r.Status,
+                    Description = r.Description,
+                    ReservedAt = r.ReservedAt,
+                    PickedUpAt = r.PickedUpAt,
+                    PickupCode = r.PickupCode,
+                    QuantityReserved = r.QuantityReserved
+                })
+                .FirstOrDefaultAsync();
+
+            if (reservation == null)
+                return NotFound();
+
+            return reservation;
+        }
+
+        // PUT: api/Reservations/5
+        [HttpPut("{id}")]
+        public async Task<IActionResult> PutReservation(uint id, UpdateReservationDto dto)
+        {
+            var reservation = await _context.Reservations.FindAsync(id);
+            if (reservation == null)
+                return NotFound();
+
+            // Update only provided fields
+            if (dto.Status != null)
+                reservation.Status = dto.Status;
+
+            if (dto.Description != null)
+                reservation.Description = dto.Description;
+
+            if (dto.PickedUpAt.HasValue)
+                reservation.PickedUpAt = dto.PickedUpAt;
+
+            await _context.SaveChangesAsync();
+            return NoContent();
+        }
+
+        // POST: api/Reservations
+        [HttpPost]
+        public async Task<ActionResult<ReservationDto>> PostReservation(CreateReservationDto dto)
+        {
+            // Generate a unique pickup code
+            var pickupCode = Guid.NewGuid().ToString("N").Substring(0, 8).ToUpper();
+
+            var reservation = new Reservation
+            {
+                FoodPostId = dto.FoodPostId,
+                UserId = dto.UserId,
+                Status = "NotReserved",
+                Description = dto.Description,  
+                ReservedAt = DateTime.UtcNow,
+                PickupCode = pickupCode
+            };
+
+            _context.Reservations.Add(reservation);
+            await _context.SaveChangesAsync();
+
+            return CreatedAtAction(nameof(GetReservation), new { id = reservation.Id }, new ReservationDto
+            {
+                Id = reservation.Id,
+                FoodPostId = reservation.FoodPostId,
+                UserId = reservation.UserId,
+                Status = reservation.Status,
+                Description = reservation.Description,
+                ReservedAt = reservation.ReservedAt,
+                PickedUpAt = reservation.PickedUpAt,
+                PickupCode = reservation.PickupCode
+            });
+        }
+
+        // DELETE: api/Reservations/5
+        [HttpDelete("{id}")]
+        public async Task<IActionResult> DeleteReservation(uint id)
+        {
+            var reservation = await _context.Reservations.FindAsync(id);
+            if (reservation == null)
+                return NotFound();
+
+            _context.Reservations.Remove(reservation);
+            await _context.SaveChangesAsync();
+
+            return NoContent();
+        }
+    }
+}
